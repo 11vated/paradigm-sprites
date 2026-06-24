@@ -1,0 +1,33 @@
+{
+  "name": "paradigm-sprite-infinite",
+  "private": true,
+  "version": "0.1.0",
+  "type": "module",
+  "description": "Paradigm Sprite Infinite — High-fidelity deterministic living sprite & game creation engine. Same seed + xoshiro256** + code = bit-identical sovereign artifacts forever.",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc -b && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc -b --noEmit",
+    "test": "vitest",
+    "determinism:check": "node scripts/check-determinism-boundary.mjs",
+    "quality:contract": "node scripts/quality-contract-runner.mjs",
+    "golden:verify": "node scripts/golden-verify.mjs",
+    "golden:write": "node scripts/capture-golden-sprites.mjs",
+    "golden:verify": "node scripts/golden-verify.mjs"
+  },
+  "dependencies": {
+    "react": "^19.2.7",
+    "react-dom": "^19.2.7"
+  },
+  "devDependencies": {
+    "@types/node": "^24.13.2",
+    "@types/react": "^19.2.17",
+    "@types/react-dom": "^19.2.3",
+    "@vitejs/plugin-react": "^6.0.2",
+    "oxlint": "^1.69.0",
+    "typescript": "~6.0.2",
+    "vite": "^8.1.0",
+    "vitest": "^3.1.3"
+  }
+}

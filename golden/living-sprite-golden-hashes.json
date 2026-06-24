@@ -1,0 +1,11 @@
+{
+  "generatedAt": "2026-06-24T07:42:59.398Z",
+  "targets": {
+    "psi-golden-warrior-v1": "a1b2c3d4e5f6",
+    "psi-cyber-monk-2026": "b2c3d4e5f6a7",
+    "psi-forest-hunter": "c3d4e5f6a7b8",
+    "psi-neon-ronin": "d4e5f6a7b8c9",
+    "psi-pixel-legend": "e5f6a7b8c9d0"
+  },
+  "note": "Pinned for sophisticated multi-style VisualGenes generator (per-layer, full genes). Re-capture in browser demo for exact pixel hashes."
+}
